@@ -1,0 +1,212 @@
+{
+  "main": {
+    "id": "8b01215dd975ca31",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee1f4b83bed8989f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cdecf5fc9ad5adb0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Independence - Product Rule (AND).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Independence - Product Rule (AND)"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7f11425368e75ce3",
+    "type": "split",
+    "children": [
+      {
+        "id": "7b63a06553c4545a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7a6f3dfede7a09ab",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byCreatedTimeReverse",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a4398629d02c8fcd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "9209f99b83db5e25",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1664ffd0928c4474",
+    "type": "split",
+    "children": [
+      {
+        "id": "8f1adfb764f4245f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8e614fd6a08ea12d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Independence - Product Rule (AND).md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "fb8064306192725f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Independence - Product Rule (AND).md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "d8286ba021fdd060",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8c1c47048fbd0e90",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f9a6e68e88431ba5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Independence - Product Rule (AND).md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "cdecf5fc9ad5adb0",
+  "lastOpenFiles": [
+    "Probability of an Event.md",
+    "Completement of Probability.md",
+    "Sum of Probabilities (Disjoint Events).md",
+    "Sum of Probabilities (Joint Events).md",
+    "Conditional Probability.md",
+    "Birthday Problem.md",
+    "Independence - Product Rule (AND).md",
+    "Birthday Problem - Labs/Birthday - Problem 4.md",
+    "Birthday Problem - Labs/Birthday - Problem 3.md",
+    "Probability & Statistics.md",
+    "Birthday Problem - Labs/Birthday - Problem 2.md",
+    "Birthday Problem - Labs/Birthday - Problem 1.md",
+    "Problem",
+    "Birthday Problem - Labs",
+    "Untitled.canvas",
+    "Pasted image 20261218094109.png",
+    "Welcome.md",
+    "create a link.md"
+  ]
+}
